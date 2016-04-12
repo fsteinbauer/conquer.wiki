@@ -42,5 +42,31 @@ Return:
 {
    success: int,
    type: int
-}```
+}
+```
+
+### update
+Parameters:
+ - userid:string(16)
+ - lat:float
+ - lng:float
+
+Return:
+```
+{
+   'success': int,
+   'powerups': list(id:int, lat:float, lng:float, type:int)
+}
+
+### sendResult
+Parameters:
+ - userid:string(16)
+ - distance: list(area:int, distance:float)
+
+Return:
+```
+{
+   success: int
+}
+``` 
 
