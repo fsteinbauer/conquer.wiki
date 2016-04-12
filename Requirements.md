@@ -30,3 +30,17 @@ Return:
 }
 ```
 
+
+### usepowerup
+Parameters:
+ - userid:string(16)
+ - lat:float
+ - lng:float
+
+Return:
+```
+{
+   success: int,
+   type: int
+}```
+
