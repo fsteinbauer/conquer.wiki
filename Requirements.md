@@ -57,6 +57,7 @@ Return:
    'success': int,
    'powerups': list(id:int, lat:float, lng:float, type:int)
 }
+```
 
 ### sendResult
 Parameters:
