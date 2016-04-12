@@ -22,11 +22,11 @@ Parameters:
  - lng:float
 
 Return: 
-```json
+```
 {
-   'success': int,
-   'powerups': list(id:int, lat:float, lng:float, type:int),
-   'highscores': list(id:int, list(name:string, points:int) )
+   success: int,
+   powerups: list(id:int, lat:float, lng:float, type:int),
+   highscores: list(id:int, list(name:string, points:int) )
 }
 ```
 
@@ -54,8 +54,8 @@ Parameters:
 Return:
 ```
 {
-   'success': int,
-   'powerups': list(id:int, lat:float, lng:float, type:int)
+   success: int,
+   powerups: list(id:int, lat:float, lng:float, type:int)
 }
 ```
 
