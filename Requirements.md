@@ -7,11 +7,13 @@ Parameters:
  - lat:float
  - lng:float
 Return: 
- {
+```
+{
    'success': int,
    'powerups': list(id:int, lat:float, lng:float, type:int),
    'highscores': list(id:int, list(name:string, points:int) )
- }
+}
+```
 
 ### login
 Parameters: 
