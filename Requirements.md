@@ -11,7 +11,7 @@ Return:
 {
    'success': int,
    'powerups': list(id:int, lat:float, lng:float, type:int),
-   'highscores': list(id:int, list(name:string, points:int) )
+   'highscores': list(id:int, list(id:string, name:string, points:int) )
 }
 ```
 
@@ -26,7 +26,7 @@ Return:
 {
    success: int,
    powerups: list(id:int, lat:float, lng:float, type:int),
-   highscores: list(id:int, list(name:string, points:int) )
+   highscores: list(id:int, list(id:string, name:string, points:int) )
 }
 ```
 
