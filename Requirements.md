@@ -10,6 +10,7 @@ Return:
 ```
 {
    'success': int,
+   'id': string(16)
    'powerups': list(id:int, lat:float, lng:float, type:int),
    'highscores': list(id:int, list(id:string, name:string, points:int) )
 }
